@@ -1,0 +1,14 @@
+# target folder
+build/
+out/
+dist/
+
+# env
+.env
+
+# log
+*.log
+
+# editor
+.vscode/
+.idea/
